@@ -87,5 +87,3 @@
 | sessionId   |:x:| session_id        |
 | location   | :x:|location        |
 | userAgent   | :x:|user_agent        |
-
-### 3. Database Schema design
